@@ -5,5 +5,5 @@
 
 ***
 
-* [Reuniones]()
-* [Reglas de trabajo]()
+* [Reuniones](Reuniones)
+* [Reglas de trabajo](Reglas)
