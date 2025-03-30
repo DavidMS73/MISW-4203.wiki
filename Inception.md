@@ -1,3 +1,7 @@
+### Backlog
+
+A continuación se presentan las HUs elegidas para desarrollar la aplicación móvil de Vinilos. Dentro de cada una de ellas, encontrará su detalle respectivo, puntos de historia de usuario, listado de tareas, diseño de UX/UI.
+
 | Código | Nombre| Descripción |
 |--|--|--|
 | [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesen | 
