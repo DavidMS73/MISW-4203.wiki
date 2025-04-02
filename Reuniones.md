@@ -47,5 +47,6 @@ Orden del día:
 4. Definición de deadlines internos.
 5. Recordar estar pendiente a los comentarios del tutor.
 6. Revisión wireframes y actualización.
+7. Actualización de la wiki.
 
 ![Evidencia Semana 2](https://github.com/user-attachments/assets/c1438545-552a-4a02-8db5-14d6dc6c5dbd)
