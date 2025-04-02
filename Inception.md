@@ -10,7 +10,7 @@ A continuación se presentan las HUs elegidas para desarrollar la aplicación m�
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el | Sprint 3
 | [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Sprint 2
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Sprint 3
-| [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Cancelado |
-| [HU08](HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |  Cancelado |
+| [HU07](HU07) | ~~Crear un álbum~~ | ~~Como coleccionista quiero agregar un álbum al listado~~ | Cancelado |
+| [HU08](HU08) | ~~Asociar tracks con un álbum~~ | ~~Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo~~ |  Cancelado |
 
 [Wireframes](https://www.figma.com/proto/e4KRUCdfH7P59mF4ncjbzv/Vinilos?node-id=0-1&t=qW3gE90pKYGKvfIV-1)
