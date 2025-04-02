@@ -27,4 +27,25 @@ Acuerdos y próximos pasos:
 
 Próxima reunión: 31 de marzo
 
-![Evidencia](https://github.com/user-attachments/assets/313ae691-d485-428d-a7b2-4ef7b5c68198)
+![Evidencia Semana 1](https://github.com/user-attachments/assets/313ae691-d485-428d-a7b2-4ef7b5c68198)
+
+## Semana 2
+
+ACTA DE REUNIÓN
+
+* Fecha: 1 de abril
+* Hora de inicio: 7pm
+* Hora de finalización: 7:40pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+1. Consolidación de trabajo de la semana.
+2. Cierre de issues no necesarios.
+3. Asignación de trabajo individual.
+4. Definición de deadlines internos.
+5. Recordar estar pendiente a los comentarios del tutor.
+6. Revisión wireframes y actualización.
+
+![Evidencia Semana 2](https://github.com/user-attachments/assets/c1438545-552a-4a02-8db5-14d6dc6c5dbd)
