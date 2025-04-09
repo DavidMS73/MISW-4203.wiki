@@ -66,8 +66,9 @@ Orden del día:
 1. Consolidación de trabajo de la semana.
 2. Revisar avances de la aplicación.
 3. Retrospectiva.
-4. Definición de deadlines internos.
-5. Actualización de la wiki.
-6. Ceremonia de planeación.
+4. Empezar co-evaluaciones.
+5. Definición de deadlines internos.
+6. Actualización de la wiki.
+7. Ceremonia de planeación.
 
 ![Evidencia Semana 3](https://github.com/user-attachments/assets/28ebe6b5-af35-496a-9725-683b66a293c1)
