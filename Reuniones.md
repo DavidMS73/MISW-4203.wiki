@@ -64,7 +64,7 @@ ACTA DE REUNIÓN
 Orden del día:
 
 1. Consolidación de trabajo de la semana.
-2. Revisar avances de la aplicación.
+2. Revisar avances de la base de la aplicación.
 3. Retrospectiva.
 4. Empezar co-evaluaciones.
 5. Definición de deadlines internos.
