@@ -70,5 +70,7 @@ Orden del día:
 5. Definición de deadlines internos.
 6. Actualización de la wiki.
 7. Ceremonia de planeación.
+8. Inicio de diagramas de arquitectura.
+9. Inicio de estrategia de pruebas.
 
 ![Evidencia Semana 3](https://github.com/user-attachments/assets/28ebe6b5-af35-496a-9725-683b66a293c1)
