@@ -13,5 +13,8 @@ A continuación se presentan las HUs elegidas para desarrollar la aplicación m�
 | [HU07](HU07) | ~~Crear un álbum~~                    | ~~Como coleccionista quiero agregar un álbum al listado~~                                     | Cancelado |
 | [HU08](HU08) | ~~Asociar tracks con un álbum~~       | ~~Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo~~          | Cancelado |
 
-
+### Wireframes
 [Wireframes](https://www.figma.com/proto/e4KRUCdfH7P59mF4ncjbzv/Vinilos?node-id=0-1&t=qW3gE90pKYGKvfIV-1)
+
+### Retrospectiva
+[Retro](https://github.com/DavidMS73/MISW-4203/wiki/Retrospectivas#retrospectiva-inception)
