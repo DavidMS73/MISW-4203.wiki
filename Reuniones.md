@@ -50,3 +50,24 @@ Orden del día:
 7. Actualización de la wiki.
 
 ![Evidencia Semana 2](https://github.com/user-attachments/assets/c1438545-552a-4a02-8db5-14d6dc6c5dbd)
+
+## Semana 3
+
+ACTA DE REUNIÓN
+
+* Fecha: 8 de abril
+* Hora de inicio: 8:45pm
+* Hora de finalización: 9:45pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+1. Consolidación de trabajo de la semana.
+2. Revisar avances de la aplicación.
+3. Retrospectiva.
+4. Definición de deadlines internos.
+5. Actualización de la wiki.
+6. Ceremonia de planeación.
+
+![Evidencia Semana 3](https://github.com/user-attachments/assets/28ebe6b5-af35-496a-9725-683b66a293c1)
