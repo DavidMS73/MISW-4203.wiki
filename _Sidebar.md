@@ -8,4 +8,4 @@
 * [Reuniones](Reuniones)
 * [Reglas de trabajo](Reglas)
 * [Retrospectivas](Retrospectivas)
-* [Diseño Arquitectura](Arquitectura)
+* [Diseño Arquitectura Base](Arquitectura)
