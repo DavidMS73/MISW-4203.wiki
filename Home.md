@@ -9,5 +9,6 @@
 
 ## Iteración 1
 
-- [Arquitectura](Arquitectura)
+- [Arquitectura Base](Arquitectura)
+- [Diagramas de Arquitectura](ArquitecturaSp1)
 - [Estrategia de pruebas](EstrategiaPruebas1)
