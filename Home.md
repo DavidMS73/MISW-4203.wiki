@@ -10,3 +10,4 @@
 ## Iteración 1
 
 - [Arquitectura](Arquitectura)
+- [Estrategia de pruebas](EstrategiaPruebas1)
