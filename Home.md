@@ -11,4 +11,4 @@
 
 - [Arquitectura Base](Arquitectura)
 - [Diagramas de Arquitectura](ArquitecturaSp1)
-- [Estrategia de pruebas](EstrategiaPruebas1)
+- [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
