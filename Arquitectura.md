@@ -9,3 +9,11 @@ Dentro de esta capa se encuentra la Activity principal de la aplicación, la cua
 **2. Data Layer**
 
 Dentro de esta capa se encuentran los diferentes Repositories de la aplicación. Se tendra uno por cada fuente de datos. La responsabilidad de cada Repository será consumir ServiceAdapters que se comuniquen con los servicios de back-end. En un futuro, si se requiere la integración con bases de datos locales (SQLite), los Repositories serán los encargados de mediar entre las diferentes fuentes de datos, tanto remotas como locales. 
+
+# Diagrama de contexto
+![image](https://github.com/user-attachments/assets/dbdc03e2-eaf5-4343-b1f7-9dd91f35f4ff)
+
+
+# Arquitectura de referencia
+![image](https://github.com/user-attachments/assets/1dc3b360-19ea-4a74-adeb-fb8410d71a13)
+
