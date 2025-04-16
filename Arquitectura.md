@@ -13,7 +13,13 @@ Dentro de esta capa se encuentran los diferentes Repositories de la aplicación.
 # Diagrama de contexto
 ![image](https://github.com/user-attachments/assets/dbdc03e2-eaf5-4343-b1f7-9dd91f35f4ff)
 
-
 # Arquitectura de referencia
 ![image](https://github.com/user-attachments/assets/1dc3b360-19ea-4a74-adeb-fb8410d71a13)
 
+# Diagrama de componentes
+
+# Diagrama de paquetes
+![image](https://github.com/user-attachments/assets/99b2fe5a-ca80-46fd-9e97-4a51ce9ee13d)
+
+
+# Diagrama de clases
