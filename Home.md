@@ -7,7 +7,7 @@
 
 [Tablero](https://github.com/users/DavidMS73/projects/5)
 
-## Iteración 1
+## Sprint 1
 
 - [Arquitectura Base](Arquitectura)
 - [Diagramas de Arquitectura](ArquitecturaSp1)
