@@ -17,6 +17,8 @@ Dentro de esta capa se encuentran los diferentes Repositories de la aplicación.
 ![image](https://github.com/user-attachments/assets/1dc3b360-19ea-4a74-adeb-fb8410d71a13)
 
 # Diagrama de componentes
+![image](https://github.com/user-attachments/assets/680c28b8-6d20-4764-95d6-a2b29c0eec1b)
+
 
 # Diagrama de paquetes
 ![image](https://github.com/user-attachments/assets/99b2fe5a-ca80-46fd-9e97-4a51ce9ee13d)
