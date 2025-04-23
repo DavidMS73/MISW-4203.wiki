@@ -74,3 +74,26 @@ Orden del día:
 9. Inicio de estrategia de pruebas.
 
 ![Evidencia Semana 3](https://github.com/user-attachments/assets/28ebe6b5-af35-496a-9725-683b66a293c1)
+
+## Semana 4
+
+ACTA DE REUNIÓN
+
+* Fecha: 22 de abril
+* Hora de inicio: 8:00pm
+* Hora de finalización: 9:00pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+1. Revisión del trabajo de la semana.
+2. Revisar avances y requerimientos faltantes con el APK ya generado.
+3. Definición de deadlines internos.
+4. Actualización de la wiki (GitFlow, diagramas de clases, componentes).
+5. Actualización de tareas.
+6. Validar estrategia de pruebas.
+7. Definir pruebas con Android L.
+8. Generar documento de resultados de estrategia de pruebas.
+
+![image](https://github.com/user-attachments/assets/678346d7-1f48-4bb4-b8a3-5298225ec008)
