@@ -95,5 +95,6 @@ Orden del día:
 6. Validar estrategia de pruebas.
 7. Definir pruebas con Android L.
 8. Generar documento de resultados de estrategia de pruebas.
+9. Revisar pruebas E2E creadas.
 
 ![image](https://github.com/user-attachments/assets/678346d7-1f48-4bb4-b8a3-5298225ec008)
