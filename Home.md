@@ -9,7 +9,6 @@
 
 ## Sprint 1
 
-- [Arquitectura Base](Arquitectura)
-- [Diagramas de Arquitectura](ArquitecturaSp1)
+- [Arquitectura de la Aplicación](Arquitectura)
 - [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
 - [APK](APK_Iteracion_1)
