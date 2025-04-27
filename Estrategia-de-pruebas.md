@@ -6,8 +6,7 @@
 
 ## Pruebas automatizadas E2E
 
-> Aclaración:
-
+> Aclaración: para el desarrollo de las pruebas E2E se usó directamente Jetpack Compose UI Testing al obtener la aprobación de los profesores y monitores para realizar las pruebas E2E de este modo.
 
 ### HU01
 
