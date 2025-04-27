@@ -5,7 +5,38 @@
 # Resultados
 
 ## Pruebas automatizadas E2E
-1. 
+
+### HU01
+
+Para todos los siguientes casos de prueba se mockea la respuesta del back con 4 álbumes.
+
+**Caso de prueba 1**
+Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se verifica que la información del título se muestra correctamente.
+
+**Caso de prueba 2**
+Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un álbum que exista, se verifica que con el filtro se muestre el título del álbum correctamente.
+
+**Caso de prueba 3**
+Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un álbum que no exista, se verifica que con el filtro no se muestre un álbum.
+
+**Caso de prueba 4**
+Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un álbum que exista, se verifica que con el filtro se muestre un álbum, se usa el botón de limpiar el campo de texto, se verifica que todos los álbumes se muestran.
+
+### HU03
+
+Para todos los siguientes casos de prueba se mockea la respuesta del back con 3 artistas.
+
+**Caso de prueba 1**
+Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se verifica que la información del nombre se muestra correctamente.
+
+**Caso de prueba 2**
+Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un artista que exista, se verifica que con el filtro se muestre el nombre del artista correctamente.
+
+**Caso de prueba 3**
+Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un artista que no exista, se verifica que con el filtro no se muestre ningún artista.
+
+**Caso de prueba 4**
+Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un artista que exista, se verifica que con el filtro se muestre un artista, se usa el botón de limpiar el campo de texto, se verifica que todos los artistas se muestran.
 
 ## Pruebas manuales
 
