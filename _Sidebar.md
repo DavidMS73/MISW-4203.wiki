@@ -9,4 +9,4 @@
 * [Reglas de trabajo](Reglas)
 * [Retrospectivas](Retrospectivas)
 * [Diseño Arquitectura Base](Arquitectura)
-* [GitFlow](GitFlow)
+* [GitFlow](https://github.com/DavidMS73/MISW-4203/wiki/GitFlow_Iteracion_1)
