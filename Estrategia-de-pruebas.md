@@ -6,6 +6,9 @@
 
 ## Pruebas automatizadas E2E
 
+> Aclaración:
+
+
 ### HU01
 
 Para todos los siguientes casos de prueba se mockea la respuesta del back con 4 álbumes.
@@ -21,6 +24,10 @@ Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se 
 
 **Caso de prueba 4**:
 Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un álbum que exista, se verifica que con el filtro se muestre un álbum, se usa el botón de limpiar el campo de texto, se verifica que todos los álbumes se muestran.
+
+**Evidencia**
+
+![image](https://github.com/user-attachments/assets/e1a7c965-a361-487f-802e-fb02e7398dad)
 
 ### HU03
 
