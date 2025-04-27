@@ -44,6 +44,9 @@ Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se 
 **Caso de prueba 4**:
 Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un artista que exista, se verifica que con el filtro se muestre un artista, se usa el botón de limpiar el campo de texto, se verifica que todos los artistas se muestran.
 
+![image](https://github.com/user-attachments/assets/5eb3dfdf-9692-42cf-aee2-392d0eae0d4a)
+
+
 ## Pruebas manuales
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
