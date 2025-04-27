@@ -50,3 +50,10 @@ Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se 
 ## Pruebas manuales
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
+
+### Issues
+
+[Issue #1](https://github.com/DavidMS73/MISW-4203/issues/54)
+
+[Issue #2](https://github.com/DavidMS73/MISW-4203/issues/55)
+
