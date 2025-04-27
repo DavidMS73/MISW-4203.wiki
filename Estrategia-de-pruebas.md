@@ -4,7 +4,7 @@
 
 # Resultados
 
-## Pruebas automatizadas E2E
+## Pruebas automatizadas de instrumentación y E2E
 
 > Aclaración: para el desarrollo de las pruebas E2E se usó directamente Jetpack Compose UI Testing al obtener la aprobación de los profesores y monitores para realizar las pruebas E2E de este modo.
 
