@@ -62,5 +62,4 @@ Dentro de esta capa se encuentran los diferentes Repositories de la aplicación.
 
 # Diagrama de clases
 ![image](https://github.com/user-attachments/assets/56c454cf-d011-4191-9e8b-c2186a93d9fe)
-> Este diagrama refleja la estructura de tipos que conforman la lógica de la aplicación
-
+> Este diagrama refleja la estructura de tipos que conforman la lógica de la aplicación. En este diagrama se puede evidenciar la arquitectura implementada tal y como se realizó en el proyecto.
