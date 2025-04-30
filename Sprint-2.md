@@ -1,11 +1,11 @@
 | Código | Nombre| Descripción |
 |--|--|--|
-| [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesen | 
-| [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |
+| [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el mismo | Sprint 2  |
+| [HU05](HU05) | Consultar listado de coleccionistas   | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Sprint 2  |
 
 ### Entregas
 
-- [Arquitectura de la Aplicación](Arquitectura)
+- [Retro](Retro_Sprint_1)
+- [Arquitectura de la Aplicación](Arquitectura Sprint 2)
 - [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
-- [APK](APK_Iteracion_1)
-- [GitFlow](GitFlow_Iteracion_1)
+- [APK](APK_Iteracion_2)
