@@ -9,3 +9,6 @@
 - [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
 - [APK](APK_Iteracion_1)
 - [GitFlow](GitFlow_Iteracion_1)
+
+Retrospectiva
+[Retro](https://github.com/DavidMS73/MISW-4203/wiki/Retrospectivas#retrospectiva-sprint-1)
