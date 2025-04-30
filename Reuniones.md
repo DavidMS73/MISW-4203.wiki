@@ -98,3 +98,25 @@ Orden del día:
 9. Revisar pruebas E2E creadas.
 
 ![image](https://github.com/user-attachments/assets/678346d7-1f48-4bb4-b8a3-5298225ec008)
+
+## Semana 5
+
+ACTA DE REUNIÓN
+
+* Fecha: 29 de abril
+* Hora de inicio: 8:00pm
+* Hora de finalización: 9:00pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+1. Revisar la estimación realizada para la iteración 1 respecto a la ejecución real.
+2. Burndown chart y texto retrospectivo.
+3. Inicio de la coevaluación.
+4. Ceremonia de planeación.
+5. Complementar estrategia de pruebas.
+6. Revisión diseño arquitectónico y complementarlo.
+7. Inicio de desarrollo de las HUs.
+
+![image](https://github.com/user-attachments/assets/a819a01c-79f2-4591-b63e-2137429c6145)
