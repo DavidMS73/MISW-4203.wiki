@@ -15,3 +15,5 @@
 Se puede evidenciar que se realizó un flujo de trabajo constante durante las semanas hábiles del sprint y según se había dejado planteado en la estrategia de pruebas. El equipo estuvo constantemente realizando sus tareas y actualizándolas en el tablero respectivo (línea morada) en los tiempos acordados, hasta completar los 10 puntos planeados en el sprint. Esta gráfica fue generada directamente en GitHub Insights (no se permite un burndown chart como tal sino burndown up). Respecto a lo planteado el flujo de trabajo se siguió a cabalidad y sin contratiempos permitiendo realizar una entrega completa y sin retrasos.
 
 ## Estrella de mar
+
+[Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764626547292088&cot=14)
