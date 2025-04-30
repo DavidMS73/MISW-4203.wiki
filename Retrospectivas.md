@@ -18,7 +18,6 @@ Se puede evidenciar que se realizó un flujo de trabajo constante durante las se
 
 ![image](https://github.com/user-attachments/assets/881732fe-21ed-480d-b786-69a7e32202d7)
 
-
-
+![image](https://github.com/user-attachments/assets/ab74f2ab-7722-41ae-9b51-cef577f1c8cd)
 
 [Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764626547292088&cot=14)
