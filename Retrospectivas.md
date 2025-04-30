@@ -16,4 +16,7 @@ Se puede evidenciar que se realizó un flujo de trabajo constante durante las se
 
 ## Estrella de mar
 
+![image](https://github.com/user-attachments/assets/881732fe-21ed-480d-b786-69a7e32202d7)
+
+
 [Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764626547292088&cot=14)
