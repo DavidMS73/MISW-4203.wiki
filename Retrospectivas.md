@@ -10,7 +10,7 @@
 
 ## Chart
 
-![chart](https://github.com/user-attachments/assets/b57204bc-9a8c-493f-8ef1-55bd8c724656)
+![image](https://github.com/user-attachments/assets/6184c4e2-4014-4f04-a3b8-e8c6905c65ad)
 
 Se puede evidenciar que se realizó un flujo de trabajo constante durante las semanas hábiles del sprint y según se había dejado planteado en la estrategia de pruebas. El equipo estuvo constantemente realizando sus tareas y actualizándolas en el tablero respectivo (línea morada) en los tiempos acordados, hasta completar los 10 puntos planeados en el sprint. Esta gráfica fue generada directamente en GitHub Insights (no se permite un burndown chart como tal sino burndown up). Respecto a lo planteado el flujo de trabajo se siguió a cabalidad y sin contratiempos permitiendo realizar una entrega completa y sin retrasos, aunque tocó realizar varios avances durante el fin de semana, se espera que en los próximos sprints se pueda avanzar un poco más entre semana.
 
