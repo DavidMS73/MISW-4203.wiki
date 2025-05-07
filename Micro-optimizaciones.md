@@ -8,7 +8,7 @@ En cuanto a performance la herramienta indica que existen diferentes archivos qu
 
 ![image](https://github.com/user-attachments/assets/55fa0476-935d-4488-b52d-7353bca1b4d6)
 
-Se advierte que es el archivo XML en donde se encuentra la definición de colores de la aplicación. Este archivo no es usado dado que la aplicación utiliza los colores definidos en un archivo de Kotlin (`com.example.vinilos.ui.theme.Color.kt`), pues la aplicación está implementada con Jetpack Compose.
+Se advierte que es el archivo XML en donde se encuentra la definición de colores de la aplicación. Este archivo no es usado dado que la aplicación utiliza los colores definidos en un archivo de Kotlin (`com.example.vinilos.ui.theme.Color.kt`), pues la aplicación está implementada con Jetpack Compose. Se procede a eliminar este archivo.
 
 Por el lado de Kotlin se observan las siguientes advertencias:
 
