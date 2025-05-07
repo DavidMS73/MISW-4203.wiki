@@ -8,4 +8,4 @@
 - [APK](APK_Iteracion_2)
 - [Arquitectura de la Aplicación](Arquitectura_Sprint_2)
 - [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
-- [Micro-optimizaciones Aplicadas](Microoptimizaciones)
+- [Micro-optimizaciones Aplicadas](Micro-optimizaciones)
