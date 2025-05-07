@@ -120,3 +120,23 @@ Orden del día:
 7. Inicio de desarrollo de las HUs.
 
 ![image](https://github.com/user-attachments/assets/a819a01c-79f2-4591-b63e-2137429c6145)
+
+## Semana 6
+
+ACTA DE REUNIÓN
+
+* Fecha: 6 de mayo
+* Hora de inicio: 9:00pm
+* Hora de finalización: 10:00pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+1. Revisión de la implementación actual y avance del sprint.
+2. Revisión micro-optimizaciones.
+3. Revisión caché de imágenes con coil.
+4. Revisión de corrutinas - implementado.
+5. Inicio de pruebas E2E.
+
+![image](https://github.com/user-attachments/assets/c6421648-53d3-4b04-9c26-5eae133c5e3a)
