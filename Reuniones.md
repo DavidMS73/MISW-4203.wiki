@@ -139,4 +139,4 @@ Orden del día:
 4. Revisión de corrutinas - implementado.
 5. Inicio de pruebas E2E.
 
-![image](https://github.com/user-attachments/assets/c6421648-53d3-4b04-9c26-5eae133c5e3a)
+![image](https://github.com/user-attachments/assets/dbb29da4-46e7-4ccf-841a-ea3f1842cca2)
