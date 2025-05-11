@@ -1,5 +1,7 @@
 # Estrategia de pruebas
 
+TODO: Colocar el PDF de la estrategia aquí
+
 # Resultados
 
 ## Pruebas automatizadas de instrumentación y E2E
