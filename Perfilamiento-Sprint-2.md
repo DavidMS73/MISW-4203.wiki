@@ -52,3 +52,11 @@ En cuanto al uso de memoria para las gráficas se usaron 50.1 MB, lo cual es má
 ![image](https://github.com/user-attachments/assets/de260566-0da6-4312-98a5-b22d884f3e1a)
 
 En este dispositivo el uso de CPU es ligeramente menor al anterior, dado que cuenta con las mejoras características entre todos los dispositivos. De la misma forma el uso del procesador nunca supera el 50% ya que la aplicación no tiene flujos que lo utilicen de forma intensiva como una vista con mapas o parecidos. 
+
+El cambio de uso de memoria en este celular no es tan drástico como en los anteriores dispositivos, pues se comienza utilizando 126 MB y se terminan usando 167.6 MB. El uso en cuanto a gráficas aquí, sin embargo, es menor al anterior celular a pesar de contar con la misma resolución. A lo largo de toda la gráfica se observa un uso más o menos estable pero que incrementa ligeramente según se recorren los flujos de la aplicación. Aquí no se tiene ningún evento de garbage collection a diferencia de los anteriores dispositivos.
+
+# Conclusiones
+
+Entre todos los dispositivos el mayor uso de CPU se tiene al comienzo del flujo, lo cual corresponde a las historias de usuario relacionadas con álbumes y su detalle, por lo que se podría investigar si es posible aplicar optimizaciónes aquí. Sin embargo, esto se puede deber a que es el flujo más intensivo ya que se tiene la mayor cantidad de elementos gráficos a comparación del resto de pantallas.
+
+En cuanto a uso de memoria, se puede concluir que por ahora se está teniendo un buen uso de memoria dado que no se advierten patrones como Jigsaw los cuales podrían indicar la presencia de memory leaks dentro de la aplicación, ya que se tienen muy pocos eventos de garbage collection a lo largo del uso de la aplicación.
