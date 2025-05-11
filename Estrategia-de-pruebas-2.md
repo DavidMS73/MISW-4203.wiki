@@ -64,6 +64,10 @@ Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del bac
 
 ![image](https://github.com/user-attachments/assets/b353aa9e-9fe5-4d5e-b8dc-eb536d9b71ad)
 
+## Resultados perfilamiento
+
+[Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-2)
+
 ## Pruebas manuales
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
