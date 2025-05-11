@@ -46,7 +46,7 @@ Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se 
 
 ![image](https://github.com/user-attachments/assets/5eb3dfdf-9692-42cf-aee2-392d0eae0d4a)
 
-## HU005
+### HU005
 
 Para todos los siguientes casos se mockea la respuesta con 2 coleccionistas.
 
