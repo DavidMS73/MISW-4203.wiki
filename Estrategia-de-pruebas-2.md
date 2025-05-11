@@ -28,6 +28,20 @@ Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se 
 
 ![image](https://github.com/user-attachments/assets/e1a7c965-a361-487f-802e-fb02e7398dad)
 
+### HU02
+
+Para todos los siguientes casos de prueba se mockea la respuesta del back con 4 álbumes.
+
+**Caso de prueba 1**:
+Un usuario entra a la pantalla del detalle del álbum, se mockea la respuesta del back, se verifica que la información del título, nombre, fecha de lanzamiento, genero y descripcion se muestra correctamente.
+
+**Caso de prueba 2**:
+Un usuario entra a la pantalla del detalle del álbum, se mockea la respuesta del back, se verifica que la informacion de la fecha de lanzamiento esta correctamente formateada ya que viene del back con un formato no amigable al usuario final.
+
+**Evidencia**
+
+![image](https://github.com/user-attachments/assets/e5460a9c-dca9-4087-abb3-37b801648981)
+
 ### HU03
 
 Para todos los siguientes casos de prueba se mockea la respuesta del back con 3 artistas.
