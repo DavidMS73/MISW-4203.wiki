@@ -37,3 +37,7 @@ Adicionalmente se selecciona la siguiente opción para tener los datos completos
 En primera instancia se observa que el uso de CPU nunca supera el 50% (a pesar de correr la aplicación con un dispositivo de gama baja), pero sí tiene picos en los que se acerca a este valor y luego baja rápidamente. Otra cosa que se puede advertir es que luego de cada tap o interacción con la aplicación (representado por los círculos en la parte superior de la imagen) sube ligeramente el uso de CPU dado que se están ejecutando métodos de lógica o se están renderizando cambios en la pantalla.
 
 Por otro lado, en cuanto a uso de memoria se observa que el uso total es de 117.7 MB. Inicialmente se observa un pico en el uso de memoria el cual luego disminuye. Se advierte que en todo el flujo se tiene un sólo llamado para garbage collection. Por último, la aplicación comienza usando 64 MB de memoria y termina utilizando 117.7 MB, lo cual es esperado ya que con cada petición que se realiza al back-end se almacenan los datos de cada respuesta.
+
+## Perfilamiento 2 (Xiaomi Redmi Note 10s)
+
+
