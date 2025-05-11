@@ -46,6 +46,24 @@ Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se 
 
 ![image](https://github.com/user-attachments/assets/5eb3dfdf-9692-42cf-aee2-392d0eae0d4a)
 
+## HU005
+
+Para todos los siguientes casos se mockea la respuesta con 2 coleccionistas.
+
+**Caso de prueba 1**:
+Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del back, se verifica que la información del nombre se muestra correctamente.
+
+**Caso de prueba 2**:
+Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un coleccionista que exista, se verifica que con el filtro se muestre el nombre del coleccionista correctamente.
+
+**Caso de prueba 3**:
+Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un coleccionista que no exista, se verifica que con el filtro no se muestre ningún coleccionista.
+
+**Caso de prueba 4**:
+Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un coleccionista que exista, se verifica que con el filtro se muestre un coleccionista, se usa el botón de limpiar el campo de texto, se verifica que todos los coleccionistas se muestran.
+
+![image](https://github.com/user-attachments/assets/b353aa9e-9fe5-4d5e-b8dc-eb536d9b71ad)
+
 ## Pruebas manuales
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
