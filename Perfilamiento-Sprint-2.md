@@ -59,4 +59,4 @@ El cambio de uso de memoria en este celular no es tan drástico como en los ante
 
 Entre todos los dispositivos el mayor uso de CPU se tiene al comienzo del flujo, lo cual corresponde a las historias de usuario relacionadas con álbumes y su detalle, por lo que se podría investigar si es posible aplicar optimizaciónes aquí. Sin embargo, esto se puede deber a que es el flujo más intensivo ya que se tiene la mayor cantidad de elementos gráficos a comparación del resto de pantallas.
 
-En cuanto a uso de memoria, se puede concluir que por ahora se está teniendo un buen uso de memoria dado que no se advierten patrones como Jigsaw los cuales podrían indicar la presencia de memory leaks dentro de la aplicación, ya que se tienen muy pocos eventos de garbage collection a lo largo del uso de la aplicación.
+En cuanto a uso de memoria, se puede concluir que por ahora se está teniendo un buen uso de memoria dado que no se advierten patrones como Jigsaw los cuales podrían indicar la presencia de memory leaks dentro de la aplicación, ya que se tienen muy pocos eventos de garbage collection a lo largo del uso.
