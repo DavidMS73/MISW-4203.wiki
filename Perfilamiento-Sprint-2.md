@@ -49,6 +49,6 @@ En cuanto al uso de memoria para las gráficas se usaron 50.1 MB, lo cual es má
 
 ## Perfilamiento 3 (Motorla G34)
 
-![image](https://github.com/user-attachments/assets/818483db-6366-43d8-b3d5-437f68a2469d)
+![image](https://github.com/user-attachments/assets/de260566-0da6-4312-98a5-b22d884f3e1a)
 
 En este dispositivo el uso de CPU es ligeramente menor al anterior, dado que cuenta con las mejoras características entre todos los dispositivos. De la misma forma el uso del procesador nunca supera el 50% ya que la aplicación no tiene flujos que lo utilicen de forma intensiva como una vista con mapas o parecidos. 
