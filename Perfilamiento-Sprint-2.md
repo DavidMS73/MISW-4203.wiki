@@ -25,12 +25,13 @@ Se realiza el perfilamiento sobre tres dispositivos:
 
 1. Xiaomi Redmi Note 8 (2021)
 2. Xiaomi Redmi Note 10s
+3. Motorola G34
 
 Adicionalmente se selecciona la siguiente opción para tener los datos completos de perfilamiento:
 
 ![image](https://github.com/user-attachments/assets/df476f2d-5135-4023-8a30-6d32e91ab700)
 
-## Perfilamiento 1 (Xiamoi Redmi Note 8 2021)
+## Perfilamiento 1 (Xiaomi Redmi Note 8 2021)
 
 ![image](https://github.com/user-attachments/assets/023ff7e4-554a-4d7a-b4fc-ad3660f7fd6d)
 
@@ -45,3 +46,7 @@ Por otro lado, en cuanto a uso de memoria se observa que el uso total es de 117.
 En este dispositivo se puede ver que el uso de CPU es menor a comparación del dispositivo anterior, ya que este celular cuenta con mejores características incluyendo velocidad del procesador. Nuevamente se repite el patrón en el que el uso de CPU aumenta seguido de cada interacción del usuario con la aplicación.
 
 En cuanto al uso de memoria para las gráficas se usaron 50.1 MB, lo cual es más del doble de lo usado por el dispositivo anterior. Esto es posiblemente debido a que este celular cuenta con una mayor resolución de pantalla, por lo que se tiene que alocar más memoria para las gráficas. De la misma forma al navegar por los flujos de la aplicación se va incrementando el uso de memoria para almacenar los datos necesarios para renderizar cada pantalla. Se comienza con aproximadamente 100 MB y se terminan usando 213 MB.
+
+## Perfilamiento 3 (Motorla G34)
+
+
