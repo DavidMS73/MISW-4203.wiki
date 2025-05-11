@@ -11,4 +11,5 @@
 - [Prácticas para evitar ANRs](Corrutinas)
 - [Micro-optimizaciones aplicadas](Micro-optimizaciones)
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
+- [Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-2)
 - [Reuniones (Semana 5 y 6)](Reuniones)
