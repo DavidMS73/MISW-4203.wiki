@@ -11,3 +11,4 @@
 - [Corrutinas](Corrutinas)
 - [Micro-optimizaciones Aplicadas](Micro-optimizaciones)
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
+- [Reuniones (Semana 5 y 6)](Reuniones)
