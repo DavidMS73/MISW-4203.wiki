@@ -25,3 +25,7 @@ Se realiza el perfilamiento sobre tres dispositivos:
 
 1. Xiaomi Redmi Note 8 (2021)
 2. Xiaomi Redmi Note 10s
+
+## Perfilamiento 1 (Xiamoi Redmi Note 8 2021)
+
+![image](https://github.com/user-attachments/assets/bd3e0acb-fa1d-4c03-bc9f-94e943a1934e)
