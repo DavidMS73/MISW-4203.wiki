@@ -7,6 +7,8 @@
 
 [Tablero](https://github.com/users/DavidMS73/projects/5)
 
+## [Sprint 2]()
+
 ## Sprint 1
 
 - [Arquitectura de la Aplicación](Arquitectura)
