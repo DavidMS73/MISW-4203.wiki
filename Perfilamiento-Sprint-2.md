@@ -40,4 +40,8 @@ Por otro lado, en cuanto a uso de memoria se observa que el uso total es de 117.
 
 ## Perfilamiento 2 (Xiaomi Redmi Note 10s)
 
+![image](https://github.com/user-attachments/assets/95c54ce0-852d-4825-9f2e-f683fdc4f026)
 
+En este dispositivo se puede ver que el uso de CPU es menor a comparación del dispositivo anterior, ya que este celular cuenta con mejores características incluyendo velocidad del procesador. Nuevamente se repite el patrón en el que el uso de CPU aumenta seguido de cada interacción del usuario con la aplicación.
+
+En cuanto al uso de memoria para las gráficas se usaron 50.1 MB, lo cual es más del doble de lo usado por el dispositivo anterior. Esto es posiblemente debido a que este celular cuenta con una mayor resolución de pantalla, por lo que se tiene que alocar más memoria para las gráficas. De la misma forma al navegar por los flujos de la aplicación se va incrementando el uso de memoria para almacenar los datos necesarios para renderizar cada pantalla. Se comienza con aproximadamente 100 MB y se terminan usando 213 MB.
