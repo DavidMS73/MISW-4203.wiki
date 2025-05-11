@@ -1,3 +1,5 @@
+# Perfilamiento
+
 El perfilamiento de la aplicación se realiza de la siguiente manera:
 
 1. Se inicia la aplicación.
@@ -18,3 +20,8 @@ El perfilamiento de la aplicación se realiza de la siguiente manera:
 - Se selecciona la pantalla artistas
 - Se escribe el filtro "Blades"
 - Se limpia el filtro
+
+Se realiza el perfilamiento sobre tres dispositivos:
+
+1. Xiaomi Redmi Note 8 (2021)
+2. Xiaomi Redmi Note 10s
