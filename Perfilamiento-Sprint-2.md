@@ -47,7 +47,7 @@ En este dispositivo se puede ver que el uso de CPU es menor a comparación del d
 
 En cuanto al uso de memoria para las gráficas se usaron 50.1 MB, lo cual es más del doble de lo usado por el dispositivo anterior. Esto es posiblemente debido a que este celular cuenta con una mayor resolución de pantalla, por lo que se tiene que alocar más memoria para las gráficas. De la misma forma al navegar por los flujos de la aplicación se va incrementando el uso de memoria para almacenar los datos necesarios para renderizar cada pantalla. Se comienza con aproximadamente 100 MB y se terminan usando 213 MB.
 
-## Perfilamiento 3 (Motorla G34)
+## Perfilamiento 3 (Motorola G34)
 
 ![image](https://github.com/user-attachments/assets/de260566-0da6-4312-98a5-b22d884f3e1a)
 
