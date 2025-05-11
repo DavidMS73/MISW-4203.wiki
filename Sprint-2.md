@@ -7,7 +7,7 @@
 
 - [APK](APK_Iteracion_2)
 - [Arquitectura de la Aplicación](Arquitectura_Sprint_2)
-- [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
+- [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas-2)
 - [Prácticas para evitar ANRs](Corrutinas)
 - [Micro-optimizaciones aplicadas](Micro-optimizaciones)
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
