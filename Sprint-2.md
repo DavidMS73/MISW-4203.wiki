@@ -9,6 +9,6 @@
 - [Arquitectura de la Aplicación](Arquitectura_Sprint_2)
 - [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas#estrategia-de-pruebas)
 - [Prácticas para evitar ANRs](Corrutinas)
-- [Micro-optimizaciones Aplicadas](Micro-optimizaciones)
+- [Micro-optimizaciones aplicadas](Micro-optimizaciones)
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
 - [Reuniones (Semana 5 y 6)](Reuniones)
