@@ -156,5 +156,6 @@ Orden del día:
 4. Actualizar estrategia de pruebas.
 5. Revisión diseño arquitectónico y complementarlo.
 6. Inicio de desarrollo de las HUs.
+7. Repartición de tareas de accesibilidad y pruebas de reconocimiento.
 
 ![image](https://github.com/user-attachments/assets/851c5658-37dc-4d32-864f-9948aeca28de)
