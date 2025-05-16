@@ -140,3 +140,18 @@ Orden del día:
 5. Inicio de pruebas E2E.
 
 ![image](https://github.com/user-attachments/assets/dbb29da4-46e7-4ccf-841a-ea3f1842cca2)
+
+## Semana 7
+
+* Fecha: 15 de Mayo
+* Hora de inicio: 7:00pm
+* Hora de finalización: 9:00pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+
+
+![image](https://github.com/user-attachments/assets/66b2f9c9-88a3-4e0b-8d5d-ccb6bfd06fd6)
+
