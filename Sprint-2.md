@@ -13,3 +13,8 @@
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
 - [Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-2)
 - [Reuniones (Semana 5 y 6)](Reuniones)
+
+
+### Retrospectiva
+
+[Retro](https://github.com/DavidMS73/MISW-4203/wiki/Retrospectivas#retrospectiva-sprint-2)
