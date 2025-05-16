@@ -1,6 +1,6 @@
 # Estrategia de pruebas
 
-**TODO:** Actualizar estrategia
+[EstrategiaPruebasVinilosSprint3.pdf](https://github.com/user-attachments/files/20236763/EstrategiaPruebasVinilosSprint3.pdf)
 
 # Resultados
 
@@ -77,6 +77,12 @@ Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del bac
 Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del back, se usa el buscador de la parte superior de la pantalla, se pone una palabra en el buscador de un coleccionista que exista, se verifica que con el filtro se muestre un coleccionista, se usa el botón de limpiar el campo de texto, se verifica que todos los coleccionistas se muestran.
 
 ![image](https://github.com/user-attachments/assets/b353aa9e-9fe5-4d5e-b8dc-eb536d9b71ad)
+
+### HU04
+**Caso de prueba 1**:
+
+### HU06
+**Caso de prueba 1**:
 
 ## Resultados perfilamiento
 
