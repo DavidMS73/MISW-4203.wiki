@@ -30,7 +30,7 @@ Un usuario entra a la pantalla de álbumes, se mockea la respuesta del back, se 
 
 ### HU02
 
-Para todos los siguientes casos de prueba se mockea la respuesta del back con 4 álbumes.
+Para todos los siguientes casos de prueba se mockea la respuesta del back con 1 álbum.
 
 **Caso de prueba 1**:
 Un usuario entra a la pantalla del detalle del álbum, se mockea la respuesta del back, se verifica que la información del título, nombre, fecha de lanzamiento, genero y descripcion se muestra correctamente.
@@ -60,6 +60,12 @@ Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se 
 
 ![image](https://github.com/user-attachments/assets/5eb3dfdf-9692-42cf-aee2-392d0eae0d4a)
 
+### HU04
+
+Para todos los siguientes casos se mockea la respuesta con 1 artista.
+
+**Caso de prueba 1**:
+
 ### HU05
 
 Para todos los siguientes casos se mockea la respuesta con 2 coleccionistas.
@@ -78,10 +84,10 @@ Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del bac
 
 ![image](https://github.com/user-attachments/assets/b353aa9e-9fe5-4d5e-b8dc-eb536d9b71ad)
 
-### HU04
-**Caso de prueba 1**:
-
 ### HU06
+
+Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
+
 **Caso de prueba 1**:
 
 ## Resultados perfilamiento
