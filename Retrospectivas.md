@@ -21,3 +21,18 @@ Se puede evidenciar que se realizó un flujo de trabajo constante durante las se
 ![image](https://github.com/user-attachments/assets/ab74f2ab-7722-41ae-9b51-cef577f1c8cd)
 
 [Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764626547292088&cot=14)
+
+
+# Retrospectiva Sprint 2
+
+## Chart
+
+
+
+## Estrella de mar
+
+![image](https://github.com/user-attachments/assets/540b37bc-aa71-40ee-a9c4-564f1858bc9f)
+
+![image](https://github.com/user-attachments/assets/0b3c0174-6a55-4c86-af3d-9bc7fdf71d0a)
+
+[Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764628328426269&cot=14)
