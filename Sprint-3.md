@@ -7,12 +7,12 @@
 
 - [APK](APK_Iteracion_2)
 - [Arquitectura de la Aplicación](https://github.com/DavidMS73/MISW-4203/wiki/Arquitectura-Sprint-3)
-- [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas-2)
+- [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas-3)
 - [Prácticas para evitar ANRs](Corrutinas)
 - [Micro-optimizaciones aplicadas](Micro-optimizaciones)
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
 - [Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-2)
-- [Reuniones (Semana 5 y 6)](Reuniones)
+- [Reuniones (Semana 7 y 8)](Reuniones)
 
 
 ### Retrospectiva
