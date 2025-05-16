@@ -153,5 +153,4 @@ Orden del día:
 
 
 
-![image](https://github.com/user-attachments/assets/66b2f9c9-88a3-4e0b-8d5d-ccb6bfd06fd6)
-
+![image](https://github.com/user-attachments/assets/851c5658-37dc-4d32-864f-9948aeca28de)
