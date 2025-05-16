@@ -92,14 +92,16 @@ Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
 
 ## Resultados perfilamiento
 
-**TODO:** Actualizar perfilamiento
-
-[Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-2)
+[Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-3)
 
 ## Pruebas manuales
 
-**TODO:** Actualizar pruebas manuales sólo HUs de este sprint
+[Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
 
 ## Issues
 
-**TODO:** Actualizar issues
+[Issue #1](https://github.com/DavidMS73/MISW-4203/issues/54)
+
+[Issue #2](https://github.com/DavidMS73/MISW-4203/issues/55)
+
+[Issue #3](https://github.com/DavidMS73/MISW-4203/issues/63)
