@@ -105,3 +105,5 @@ Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
 [Issue #2](https://github.com/DavidMS73/MISW-4203/issues/55)
 
 [Issue #3](https://github.com/DavidMS73/MISW-4203/issues/63)
+
+TO-DO Add issues
