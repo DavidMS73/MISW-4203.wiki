@@ -150,7 +150,11 @@ Orden del día:
 * Asistentes: Todos
 
 Orden del día:
-
-
+1. Confirmación de llenado de las coevaluaciones.
+2. Burndown chart y texto retrospectivo.
+3. Ceremonia de planeación.
+4. Actualizar estrategia de pruebas.
+5. Revisión diseño arquitectónico y complementarlo.
+6. Inicio de desarrollo de las HUs.
 
 ![image](https://github.com/user-attachments/assets/851c5658-37dc-4d32-864f-9948aeca28de)
