@@ -64,4 +64,4 @@ Dentro de esta capa se encuentran los diferentes Repositories de la aplicación.
 
 ![image](https://github.com/user-attachments/assets/9cfdfd1d-f145-4330-9cb1-4c92e6207cb0)
 
-> Este diagrama refleja la estructura de tipos que conforman la lógica de la aplicación. En este diagrama se puede evidenciar la arquitectura implementada tal y como se realizó en el proyecto. Haga click aqui en [Board Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764628671394811&cot=14) para ver a mas detalle el diagrama
+> Este diagrama refleja la estructura de tipos que conforman la lógica de la aplicación. En este diagrama se puede evidenciar la arquitectura implementada tal y como se realizó en el proyecto. Haga click aqui en [Miro board](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764628671394811&cot=14) para ver a mas detalle el diagrama
