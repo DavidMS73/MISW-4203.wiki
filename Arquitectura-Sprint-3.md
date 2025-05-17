@@ -42,7 +42,7 @@ Dentro de esta capa se encuentran los diferentes Repositories de la aplicación.
 
 
 # Diagrama de paquetes
-![image](https://github.com/user-attachments/assets/99b2fe5a-ca80-46fd-9e97-4a51ce9ee13d)
+![image](https://github.com/user-attachments/assets/9e98ab37-24ea-43d9-944d-f13a0f0f59f3)
 > Representa la organización lógica del proyecto com.example.vinilos, separando claramente la capa de UI (interfaz de usuario) y la capa de Data (gestión de datos).
 >
 > Paquete ui: contiene todos los componentes relacionados con la presentación y la interacción del usuario.
