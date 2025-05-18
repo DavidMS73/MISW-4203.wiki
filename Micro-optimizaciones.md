@@ -22,6 +22,11 @@ Luego de aplicar estas optimizaciones se corre LINT nuevamente y se obtienen los
 
 Se advierte que ya no existen más optimizaciones de performance por aplicar. Las advertencias restantes sugieren cambios en el nombramiento de dependencias y variables, por lo que no influyen en el rendimiento de la aplicación.
 
+Ejemplo de librerías importadas y que no se usan:
+
+<img src="https://github.com/user-attachments/assets/981d3e05-3e20-4ac1-a732-ec7f36cc857e" width="50%">
+
+
 ## Optimizaciones de Código
 
 En tres pantallas diferentes se tiene la funcionalidad de filtrar a partir del nombre. Para ello los viewmodels implementan una función usando los métodos de las librerías de colecciones a fin de tener implementaciones más eficientes:
