@@ -5,7 +5,7 @@
 
 ### Entregas
 
-- [APK](APK_Iteracion_2)
+- [APK](APK_Iteracion_3)
 - [Arquitectura de la Aplicación](https://github.com/DavidMS73/MISW-4203/wiki/Arquitectura-Sprint-3)
 - [Estrategia de pruebas](https://github.com/DavidMS73/MISW-4203/wiki/Estrategia-de-pruebas-3)
 - [Prácticas para evitar ANRs](Corrutinas)
