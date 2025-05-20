@@ -98,6 +98,11 @@ Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
 
+## Ripper (usando Firebase Studio Test Lab)
+
+El diagrama generado por Firebase es muy grande para mostrarlo en esta pantalla, sugerimos visualizarlo por medio de [Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764628912682192&cot=14)
+
+
 ## Issues
 
 [Issue #1](https://github.com/DavidMS73/MISW-4203/issues/54)
