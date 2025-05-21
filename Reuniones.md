@@ -159,3 +159,24 @@ Orden del día:
 7. Repartición de tareas de accesibilidad y pruebas de reconocimiento.
 
 ![image](https://github.com/user-attachments/assets/851c5658-37dc-4d32-864f-9948aeca28de)
+
+## Semana 8
+
+ACTA DE REUNIÓN
+
+* Fecha: 20 de mayo
+* Hora de inicio: 8:30pm
+* Hora de finalización: 9:30pm
+* Lugar: Zoom
+* Asistentes: Todos
+
+Orden del día:
+
+1. Revisión de la implementación actual, avance del sprint y próximos pasos.
+2. Revisión de actualización wiki de micro-optimizaciones.
+3. Revisión wiki.
+4. Avances mostrados en Firebase del Ripper.
+5. Revisión de cómo se debe ejecutar el monkey.
+6. Actualización de pruebas E2E.
+
+![image](https://github.com/user-attachments/assets/58615b1b-cbf9-487f-9d32-7d11c84c8a38)
