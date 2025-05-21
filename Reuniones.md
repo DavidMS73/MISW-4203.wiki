@@ -178,5 +178,6 @@ Orden del día:
 4. Avances mostrados en Firebase del Ripper.
 5. Revisión de cómo se debe ejecutar el monkey.
 6. Actualización de pruebas E2E.
+7. Inicio de revisión de accesibilidad.
 
 ![image](https://github.com/user-attachments/assets/58615b1b-cbf9-487f-9d32-7d11c84c8a38)
