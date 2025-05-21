@@ -174,7 +174,7 @@ Orden del día:
 
 1. Revisión de la implementación actual, avance del sprint y próximos pasos.
 2. Revisión de actualización wiki de micro-optimizaciones.
-3. Revisión wiki.
+3. Revisión wiki sprint 3.
 4. Avances mostrados en Firebase del Ripper.
 5. Revisión de cómo se debe ejecutar el monkey.
 6. Actualización de pruebas E2E.
