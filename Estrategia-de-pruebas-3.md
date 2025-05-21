@@ -102,6 +102,18 @@ Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
 
 El diagrama generado por Firebase es muy grande para mostrarlo en esta pantalla, sugerimos visualizarlo por medio de [Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764628912682192&cot=14)
 
+En la primera ejecucion, con el APK entregado en Sprint 2, los resultados fueron los siguientes
+![image](https://github.com/user-attachments/assets/62640afa-5524-402f-b068-af95de779e3b)
+
+Se mencionan los siguientes problemas
+
+![image](https://github.com/user-attachments/assets/700348ad-a8ea-4b07-b635-e17a28ddfd0a)
+![image](https://github.com/user-attachments/assets/10ba7686-6107-4602-85d3-8b157b971353)
+
+Despues de incluir las historias de usuario del sprint 3, se realizan los ajustes sugeridos, se vuelve a ejecutar el Ripper en TestLab y evidenciamos la mejora en el reporte generado
+
+TODO: Incluir aqui la foto de la segunda ejecucion del Ripper 
+
 
 ## Issues
 
