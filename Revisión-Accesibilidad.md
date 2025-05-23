@@ -70,6 +70,6 @@ En el componente para filtrar los listados se agrega una etiqueta para el botón
 
 ![image](https://github.com/user-attachments/assets/e76bb54a-5416-464f-9a82-1b17167d7c83)
 
-Se aumentó el tamaño para el componente de listado de coleccionista a fin de que sea más fácil de presionarlo.
+Se aumentó el tamaño para el componente de listado de coleccionista a fin de que sea más fácil presionarlo.
 
 ![image](https://github.com/user-attachments/assets/6618a273-50ef-4d66-ae55-cf51dd0d756a)
