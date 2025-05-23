@@ -64,5 +64,4 @@ En la barra superior de navegación se agregan etiquetas de accesibilidad a los 
 
 En el componente para las imágenes con título se agrega una etiqueta a la imágen:
 
-![image](https://github.com/user-attachments/assets/5a1f80e5-fea1-42e5-aaa5-aad9aead4bd2)
-
+![image](https://github.com/user-attachments/assets/e5948962-f276-4680-8cf4-126e0605ed2e)
