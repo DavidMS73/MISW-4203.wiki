@@ -64,4 +64,12 @@ En la barra superior de navegación se agregan etiquetas de accesibilidad a los 
 
 En el componente para las imágenes con título se agrega una etiqueta a la imágen:
 
-![image](https://github.com/user-attachments/assets/e5948962-f276-4680-8cf4-126e0605ed2e)
+![image](https://github.com/user-attachments/assets/7fcedc78-0f55-40db-8e4b-88edb2401b62)
+
+En el componente para filtrar los listados se agrega una etiqueta para el botón de limpiar filtro:
+
+![image](https://github.com/user-attachments/assets/e76bb54a-5416-464f-9a82-1b17167d7c83)
+
+Se aumentó el tamaño para el componente de listado de coleccionista a fin de que sea más fácil de presionarlo.
+
+![image](https://github.com/user-attachments/assets/6618a273-50ef-4d66-ae55-cf51dd0d756a)
