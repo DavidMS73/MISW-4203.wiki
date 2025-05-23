@@ -56,5 +56,9 @@ Por otro lado, se intenta hacer uso del Lint de Android, pero no se obtienen sug
 
 ![image](https://github.com/user-attachments/assets/2bf8b3d1-b161-43b5-bf6d-544897982e23)
 
+# Mejoras de accesibilidad
 
-### Mejoras
+En la barra superior de navegación se agregan etiquetas de accesibilidad a los íconos:
+
+![image](https://github.com/user-attachments/assets/a694612f-b8fd-4ec9-9e14-86e13517ac48)
+
