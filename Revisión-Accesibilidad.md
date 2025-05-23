@@ -38,6 +38,8 @@ Se hacen las mismas sugerencias, pero adicionalmente se sugiere agregando una et
 
 Se sugiere agregar la etiqueta al botón de volver.
 
+### Listado de coleccionistas
+
 <p align="center">
     <img 
         src="https://github.com/user-attachments/assets/f3d8b7a3-6a82-4fb6-be0c-a1f2acf0b2bc" 
@@ -46,3 +48,13 @@ Se sugiere agregar la etiqueta al botón de volver.
 </p>
 
 Se sugiere que cada elemento de coleccionista se agrande para que sea más fácil presionarlo.
+
+### Observaciones
+
+En el resto de las pantallas se tienen los mismos problemas ya detectados, como agregar etiquetas a los botones de atrás y al ícono para limpiar el filtro.
+Por otro lado, se intenta hacer uso del Lint de Android, pero no se obtienen sugerencias de accesibilidad, probablemente debido a que esta herramienta aún no está optimizada completamente para Jetpack Compose.
+
+![image](https://github.com/user-attachments/assets/2bf8b3d1-b161-43b5-bf6d-544897982e23)
+
+
+### Mejoras
