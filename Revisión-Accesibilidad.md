@@ -25,7 +25,7 @@ Aquí se sugiere:
     />
 </p>
 
-Se hacen las mismas sugerencias, pero adicionalmente se sugiere agregando una etiqueta de accesibilidad en el botón para limpiar el contenido del filtro.
+Se hacen las mismas sugerencias, pero adicionalmente se sugiere agregar una etiqueta de accesibilidad en el botón para limpiar el contenido del filtro.
 
 ### Detalle de álbum
 
