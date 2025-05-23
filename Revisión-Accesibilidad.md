@@ -5,7 +5,9 @@ Se utiliza la aplicación de test de accesibilidad, y por cada una de las pantal
 ### Listado de álbumes
 
 <table>
-    <tr>hello world</tr>
+    <tr>
+        <td>hello world</td>
+    </tr>
 </table>
 
 <div style="width: 100%; display: flex; justify-content: center; background-color: red">
