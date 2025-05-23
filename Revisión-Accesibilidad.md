@@ -4,7 +4,7 @@ Se utiliza la aplicación de test de accesibilidad, y por cada una de las pantal
 
 ### Listado de álbumes
 
-<table>
+<table style="border: none;">
     <tr>
         <td>hello world</td>
     </tr>
