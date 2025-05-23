@@ -12,6 +12,7 @@
 - [Micro-optimizaciones aplicadas](Micro-optimizaciones)
 - [Buenas prácticas de consumo de memoria](Consumo_memoria)
 - [Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-3)
+- [Revisión Accesibilidad](Revisión-Accesibilidad)
 - [Reuniones (Semana 7 y 8)](Reuniones)
 
 
