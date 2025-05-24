@@ -185,6 +185,7 @@ De esta ejecución no se sube video ya que duró 25 min en su ejecución y es un
 
 <img width="200" alt="ejecucion-5" src="https://github.com/user-attachments/assets/7f07baa3-debf-4971-aa46-1bc848c3fa88" />
 
+[Log de ejecución](https://github.com/user-attachments/files/20427949/log_video_5.txt)
 
 ### Resultado
 
