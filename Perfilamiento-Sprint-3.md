@@ -55,7 +55,7 @@ En este dispositivo el uso de CPU es ligeramente menor al anterior, dado que cue
 
 El cambio de uso de memoria en este celular no es tan drástico como en los anteriores dispositivos, pues se comienza utilizando 126 MB y se terminan usando 167.6 MB. El uso en cuanto a gráficas aquí, sin embargo, es menor al anterior celular a pesar de contar con la misma resolución. A lo largo de toda la gráfica se observa un uso más o menos estable pero que incrementa ligeramente según se recorren los flujos de la aplicación. Aquí no se tiene ningún evento de garbage collection a diferencia de los anteriores dispositivos.
 
-# Perfilamiento HU4 y 6
+# Perfilamiento HU4 y HU6
 
 Para perfilar las historias 4 y 6 se realiza el mismo procedimiento pero el recorrido de la aplicación se hace así:
 
