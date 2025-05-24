@@ -65,6 +65,16 @@ Un usuario entra a la pantalla de artistas, se mockea la respuesta del back, se 
 Para todos los siguientes casos se mockea la respuesta con 1 artista.
 
 **Caso de prueba 1**:
+Un usuario entra al detalle de un artista, se mockea la respuesta del back y se verifica que el nombre del artista se renderize en pantalla`
+
+**Caso de prueba 2**:
+Un usuario entra al detalle de un artista, se mockea la respuesta del back y se verifica que los albumes asociados al mismo se muestren en pantalla.
+
+**Caso de prueba 3**:
+Un usuario entra al detalle de un artista, se mockea la respuesta del back y se verifica que la foto del artista se muestre en el placeholder definido.
+
+![image](https://github.com/user-attachments/assets/4cf7b5fe-8b4c-4b82-bd36-ac25508c38fd)
+
 
 ### HU05
 
