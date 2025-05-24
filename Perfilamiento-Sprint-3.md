@@ -80,7 +80,9 @@ Se observa el mismo comportamiento que en el anterior perfilamiento, pero a dife
 
 ### Perfilamiento 3 (Motorola G34)
 
+![image](https://github.com/user-attachments/assets/871700a9-d1ef-44cb-bef8-2d28d01c08f9)
 
+Se evidencia el mismo comportamiento, pero en este dispositivo se evidencia un uso de RAM que no supera los 50 MB siendo el más bajo de los 3 celulares. Por otra parte también se observa un uso bajo de CPU, ya que está bastante alejado del 50% en toda la ejecución.
 
 # Conclusiones
 
