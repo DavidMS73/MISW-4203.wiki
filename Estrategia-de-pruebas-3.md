@@ -157,6 +157,13 @@ Los videos de cada ejecución se encuentran en [videos monkey](https://drive.goo
 
 [Log de ejecución](https://github.com/user-attachments/files/20426421/log_video_3.txt)
 
+### Ejecución 4
+
+* Seed: 562482345
+* Count: 10000
+* Throttle: 300
+
+
 
 ## Issues
 
