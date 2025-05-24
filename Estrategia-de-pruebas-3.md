@@ -104,6 +104,9 @@ Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
 
 [Perfilamiento](https://github.com/DavidMS73/MISW-4203/wiki/Perfilamiento-Sprint-3)
 
+## Revisión de accesibilidad
+[Accesibilidad](https://github.com/DavidMS73/MISW-4203/wiki/Revisi%C3%B3n-Accesibilidad)
+
 ## Pruebas manuales
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1dCyfE4ejVeGsYg6yeeam80qjuNR5rNRg99cCEI_pbas/edit?usp=sharing)
@@ -123,6 +126,36 @@ Se mencionan los siguientes problemas
 Despues de incluir las historias de usuario del sprint 3, se realizan los ajustes sugeridos, se vuelve a ejecutar el Ripper en TestLab y evidenciamos la mejora en el reporte generado
 
 TODO: Incluir aqui la foto de la segunda ejecucion del Ripper 
+
+## Monkey
+
+Los videos de cada ejecución se encuentran en [videos monkey](https://drive.google.com/drive/folders/1o9n8jDGHModtv8KMgopj-q3umfPY1IoY?usp=sharing).
+
+### Ejecución 1
+
+* Seed: 1747856435711
+* Count: 100
+
+<img width="800" alt="SS video 1-1" src="https://github.com/user-attachments/assets/6fa70064-e59d-4633-9e1f-b922c6699ffe" />
+
+<img width="800" alt="SS video 1-2" src="https://github.com/user-attachments/assets/d6e18e0d-3fff-4b98-bd24-29de0b1add3c" />
+
+### Ejecución 2
+
+* Seed: 1748008014251
+* Count: 100
+
+<img width="800" alt="SS video 2-1" src="https://github.com/user-attachments/assets/a471099b-2b9b-4cf8-8329-72db3b1d0380" />
+
+<img width="800" alt="SS video 2-2" src="https://github.com/user-attachments/assets/ad21d466-626e-437b-a4e1-3fc25a616a46" />
+
+### Ejecución 3
+
+* Seed: 3247
+* Count: 1000
+* Throttle: 300
+
+[Log de ejecución](https://github.com/user-attachments/files/20426421/log_video_3.txt)
 
 
 ## Issues
