@@ -163,7 +163,9 @@ Los videos de cada ejecución se encuentran en [videos monkey](https://drive.goo
 * Count: 10000
 * Throttle: 300
 
+### Resultado
 
+En todas las pruebas aleatorias con el monkey dejadas como resultado en la wiki y otras realizadas no se encuentra ningún problema ni ningún bug, todas son satisfactorias. Se realizaron las pruebas con varias semillas, sin semilla predefinida, con throttle, sin throttle, y todas son correctas.
 
 ## Issues
 
