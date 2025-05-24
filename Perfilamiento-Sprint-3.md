@@ -66,12 +66,6 @@ Para perfilar las historias 4 y 6 se realiza el mismo procedimiento pero el reco
 - Se presiona el primer artista
 - Se presiona el botón atrás en el detalle de artista para volver
 
-Para este perfilamiento se utilizan los siguientes dipsositivos:
-
-1. Xiaomi Redmi Note 8 (2021)
-2. Xiaomi Redmi Note 10s
-3. ???
-
 ### Perfilamiento 1 (Xiaomi Redmi Note 8 2021)
 
 ![image](https://github.com/user-attachments/assets/665d895e-032b-4e24-9368-6a1989887eb7)
@@ -80,9 +74,13 @@ En este perfilamiento nuevamente se observa que el uso de CPU nunca supera el 50
 
 ### Perfilamiento 2 (Xiaomi Redmi Note 10s)
 
+![image](https://github.com/user-attachments/assets/70925795-0489-4b20-be4b-8f28202cfda2)
+
+Se observa el mismo comportamiento que en el anterior perfilamiento, pero a diferencia se consume más memoria RAM, que en su mayor parte es memoria dedicada a gráficos. En cuanto a CPU, se observa un uso sustancialmente menor dado que el dispositivo es de mayor capacidades.
+
+### Perfilamiento 3 (Motorola G34)
 
 
-### Perfilamiento 3 (???)
 
 # Conclusiones
 
