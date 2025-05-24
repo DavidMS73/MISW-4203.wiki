@@ -183,4 +183,4 @@ En todas las pruebas aleatorias con el monkey dejadas como resultado en la wiki 
 
 [Issue #3](https://github.com/DavidMS73/MISW-4203/issues/63)
 
-TO-DO Add issues
+Por parte de las pruebas aleatorias con monkeys no se genera ningún issue adicional debido a que todas fueron satisfactorias.
