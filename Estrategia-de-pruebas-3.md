@@ -165,11 +165,18 @@ Los videos de cada ejecución se encuentran en [videos monkey](https://drive.goo
 
 [Log de ejecución](https://github.com/user-attachments/files/20427844/log_video_4.txt)
 
+El tiempo de ejecución de esta prueba fue 12 min.
+
 ### Ejecución 5
 
 * Seed: 23445243
 * Count: 20000
 * Throttle: 300
+
+De esta ejecución no se sube video ya que duró 25 min en su ejecución y es un archivo muy grande.
+
+<img width="200" alt="ejecucion-5" src="https://github.com/user-attachments/assets/7f07baa3-debf-4971-aa46-1bc848c3fa88" />
+
 
 ### Resultado
 
