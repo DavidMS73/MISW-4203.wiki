@@ -98,7 +98,13 @@ Un usuario entra a la pantalla de coleccionistas, se mockea la respuesta del bac
 
 Para todos los siguientes casos se mockea la respuesta con 1 coleccionista.
 
-**Caso de prueba 1**:
+**Caso de prueba 1**: El usuario entra al detalle de un coleccionista, se mockea la respuesta del back y se verifica que el nombre del coleccionista se renderice en la pantalla.
+
+**Caso de prueba 2**: El usuario entra al detalle de un coleccionista, se mockea la respuesta del back y se verifica que el teléfono del coleccionista esté correctamente formateado.
+
+**Caso de prueba 3**: El usuario entra al detalle de un coleccionista, se mockea la respuesta del back y se verifica que el correo del coleccionista esté correctamente formateado.
+
+![image](https://github.com/user-attachments/assets/6aa84568-87b4-409d-bc38-a177b2609ade)
 
 ## Resultados perfilamiento
 
