@@ -125,7 +125,15 @@ Se mencionan los siguientes problemas
 
 Despues de incluir las historias de usuario del sprint 3, se realizan los ajustes sugeridos, se vuelve a ejecutar el Ripper en TestLab y evidenciamos la mejora en el reporte generado
 
-TODO: Incluir aqui la foto de la segunda ejecucion del Ripper 
+## Segunda ejecucion del Ripper
+
+El diagrama generado por Firebase es muy grande para mostrarlo en esta pantalla, sugerimos visualizarlo por medio de
+[Miro](https://miro.com/app/board/uXjVIFZFpac=/?moveToWidget=3458764629562488545&cot=14)
+
+En la segunda ejecucion, con el APK entregado en Sprint 3, los resultados fueron los siguientes
+![image](https://github.com/user-attachments/assets/477c7ddc-47cb-4339-9c91-8756d3eeddd9)
+
+
 
 ## Monkey
 
