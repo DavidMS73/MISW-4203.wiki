@@ -1,6 +1,4 @@
-# Perfilamiento
-
-**TODO:** Actualizar esto.
+# Perfilamiento general
 
 El perfilamiento de la aplicación se realiza de la siguiente manera:
 
@@ -56,6 +54,31 @@ En cuanto al uso de memoria para las gráficas se usaron 50.1 MB, lo cual es má
 En este dispositivo el uso de CPU es ligeramente menor al anterior, dado que cuenta con las mejoras características entre todos los dispositivos. De la misma forma el uso del procesador nunca supera el 50% ya que la aplicación no tiene flujos que lo utilicen de forma intensiva como una vista con mapas o parecidos. 
 
 El cambio de uso de memoria en este celular no es tan drástico como en los anteriores dispositivos, pues se comienza utilizando 126 MB y se terminan usando 167.6 MB. El uso en cuanto a gráficas aquí, sin embargo, es menor al anterior celular a pesar de contar con la misma resolución. A lo largo de toda la gráfica se observa un uso más o menos estable pero que incrementa ligeramente según se recorren los flujos de la aplicación. Aquí no se tiene ningún evento de garbage collection a diferencia de los anteriores dispositivos.
+
+# Perfilamiento HU4 y 6
+
+Para perfilar las historias 4 y 6 se realiza el mismo procedimiento pero el recorrido de la aplicación se hace así:
+
+- Se presiona el tab para ir al listado de coleccionistas
+- Se presiona el primer coleccionista de la lista
+- En el detalle de coleccionista se presiona el botón atrás para volver
+- Se presional el tab para ir al listado de artistas
+- Se presiona el primer artista
+- Se presiona el botón atrás en el detalle de artista para volver
+
+Para este perfilamiento se utilizan los siguientes dipsositivos:
+
+1. Xiaomi Redmi Note 8 (2021)
+2. Xiaomi Redmi Note 10s
+3. ???
+
+### Perfilamiento 1 (Xiaomi Redmi Note 8 2021)
+
+
+
+### Perfilamiento 2 (Xiaomi Redmi Note 10s)
+
+### Perfilamiento 3 (???)
 
 # Conclusiones
 
