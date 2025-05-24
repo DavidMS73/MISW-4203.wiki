@@ -1,6 +1,6 @@
 # Estrategia de pruebas
 
-[EstrategiaPruebasVinilosSprint3.pdf](https://github.com/user-attachments/files/20236763/EstrategiaPruebasVinilosSprint3.pdf)
+[EstrategiaPruebasVinilosSprint3.pdf](https://github.com/user-attachments/files/20427900/EstrategiaPruebasVinilosSprint3.pdf)
 
 # Resultados
 
