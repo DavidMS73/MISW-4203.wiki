@@ -74,9 +74,13 @@ Para este perfilamiento se utilizan los siguientes dipsositivos:
 
 ### Perfilamiento 1 (Xiaomi Redmi Note 8 2021)
 
+![image](https://github.com/user-attachments/assets/665d895e-032b-4e24-9368-6a1989887eb7)
 
+En este perfilamiento nuevamente se observa que el uso de CPU nunca supera el 50%, dado que las tareas que se realizan en estas historias no son intensivas. De la misma forma se observa el patrón en el que incrementa la memoria al navegar por cada una de las funcionalidades de la aplicación ya que se están almacenando los datos devueltos por el BE en RAM. El uso de memoria tampoco es intensivo, dado que no se superan los 100 MB de uso. Con los eventos de presionado se observa que luego de ser lanzados se incrementa ligeramente el uso de CPU, puesto que se están haciendo diferentes tareas como las peticiones al BE y la carga de imágenes en caché. Por último, en cuanto al uso de multi-threading se evidencia trabajo en un thread diferente al principal en donde se realizan las peticiones a fin de no bloquear el thread principal. Este trabajo comienza a ser ejecutado luego de que el usuario cambia de tab o ingresa a las pantallas de detalle ya que en esos momentos se realizan las peticiones.
 
 ### Perfilamiento 2 (Xiaomi Redmi Note 10s)
+
+
 
 ### Perfilamiento 3 (???)
 
